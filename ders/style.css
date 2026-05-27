@@ -1,0 +1,453 @@
+
+.s-kapsayici{
+      background: url(resimler/6.jpg);
+      height: 100vh;
+      background-size: 100% 100%;
+      /* Hocam arkadaki resmi koymak için bunu kullandım.*/
+}
+
+.s-kapsayici .s-icerik{
+      width: 100%;
+      height: 17%;
+      background: rgba(255, 255, 255, 0.8);
+/*Bu üstteki açılır menünün rengi için.*/
+}
+
+.s-icerik .sahraclub{
+      float: left;
+      margin-left: 50px;
+      margin-top: 20px;
+}
+
+.s-icerik .sahraclub a{
+  text-decoration: none;
+      font-size: 40px;
+      font-family: sans-serif;
+      color: aliceblue;
+      font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+/*Fitness salonumun ismi için düzenleme yaptım.*/
+}
+
+
+.s-icerik ul{
+      float: right;
+      margin-right: 20px;
+}
+
+.s-icerik ul li{
+      list-style: none;
+      float: left;
+      margin: 0px;
+      line-height: 120px;
+/*Burda açılabilir menümün seçeneklerini yan yana yazmak için kullandım.*/
+}
+
+.s-icerik ul li a{
+      color: aliceblue;
+      text-decoration: none;
+      font-size: 20px;
+      padding: 6px 13px;
+      font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+
+.s-icerik ul li a.active,
+.s-icerik ul li a:hover{
+      background: crimson;
+      border-radius: 2px;
+/*Bu açılabilir menülerin seçeneklerinin üzerine geldiğimizde farklı renk çıkması için.*/
+}
+
+
+body{
+    margin:0;
+    padding:0;
+    background:#111;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+.s-kayitformu{
+      width: 300px;
+      padding: 20px;
+      text-align: center;
+      background: url(resimler/tg.jpg);
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      overflow: hidden;
+      margin: 0 8px;
+      /*Kayıt formum için düzenlemeler hocamm*/
+}
+
+.s-kayitformu h1{
+     margin-top: 100px; 
+      color: aliceblue; 
+      font-size: 40px;     
+      /*Kayıt ol yazımın düzenlemesi.*/
+}
+
+.s-kayitformu input{
+      display: block;
+      width: 100%;
+      padding: 0 16px;
+      height: 44px;
+      text-align: center;
+      box-sizing: border-box;
+      border: none;
+}
+
+.txt{
+      margin: 20px 0px;
+      border-radius: 7px;
+}
+
+.signup-btn:hover{
+      transform: scale(0.96);
+      background: #fff;
+      color: #538fef;
+}
+
+.s-kayitformu a{
+      text-decoration: none;
+      color: #fff;
+      font-size: 14px;
+      padding: 10px;
+      transition: 0.8s;
+      display: block;
+}
+
+.s-kayitformu a:hover{
+      color: yellow;
+      /*Şifrenizi mi unuttunuz yazımın rengi için.*/
+}
+
+
+
+table {
+  font-family: arial, sans-serif;
+  border-collapse: collapse;
+  width: 100%;
+  background: rgb(148, 16, 42);
+  /*Tabloma geldik hocamm.*/
+}
+
+td, th {
+  border: 1px solid #000000;
+  text-align: left;
+  padding: 8px;
+  color: #fff;
+}
+
+tr:nth-child(even) {
+  background-color: #000000;
+}
+
+tr:nth-child(odd){
+    background-color: rgb(148, 16, 42);
+}
+
+
+.s-iletisim{
+      width: 300px;
+      padding: 20px;
+      text-align: center;
+      background: url(resimler/tg.jpg);
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      overflow: hidden;
+      margin-left: 450px;
+      /*Burada iletişim formumun düzenlemesini yaptım.*/
+}
+
+.s-iletisim h1{
+     margin-top: 100px; 
+      color: aliceblue; 
+      font-size: 40px;     
+}
+
+.s-iletisim input{
+      display: block;
+      width: 100%;
+      padding: 0 16px;
+      height: 44px;
+      text-align: center;
+      box-sizing: border-box;
+      border: none;
+}
+
+
+.signup-btn{
+      margin-top: 60px;
+      margin-bottom: 20px;
+      background: #538fef;
+      color: aliceblue;
+      border-radius: 44px;
+      cursor: pointer;
+      transition: 0.8s;
+      display: block;
+}
+
+.signup-btn:hover{
+      transform: scale(0.96);
+      background: #fff;
+      color: #538fef;
+}
+
+.s-iletisim a{
+      text-decoration: none;
+      color: #fff;
+      font-size: 14px;
+      padding: 10px;
+      transition: 0.8s;
+      display: block;
+}
+
+.s-iletisim a:hover{
+      color: yellow;
+}
+
+.s-iletisim{
+     margin: 10px;
+   
+}
+
+
+.s-video{
+     position: fixed;
+     top: 430px;
+     right: 20px;
+     width: 300px;
+     z-index: 999;
+}
+
+
+.s-paragraf{
+      padding: 20px;
+      /*Tablomun altına bir paragraf eklemek istedim.*/
+}
+
+
+.s-mesajalani{
+      width: 40px; ;
+      font-family: Georgia, 'Times New Roman', Times, serif;
+      padding: 30px;
+    
+}
+
+
+
+.s-konum{
+      padding: 20px;
+}
+
+.s-baslik{
+z-index: 900;
+text-align: center;
+width: 800px;
+padding: 200px;
+top: 70%;
+left: 100%;
+color: #fff;
+font-size: x-large;
+margin-left: 100px;
+font-family: Georgia, 'Times New Roman', Times, serif;
+/*Ana sayfamdaki başlığım için düzenleme yaptım.*/
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+
+.s-menu{
+    width:100%;
+    height:80px;
+    background:black;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    padding:0 50px;
+}
+
+.s-logo p{
+    color:#B22222;
+    font-size:28px;
+    font-weight:bold;
+}
+
+.s-menu ul{
+    display:flex;
+    list-style:none;
+    gap:30px;
+}
+
+.s-menu ul li a{
+    color:white;
+    text-decoration:none;
+    font-size:18px;
+    transition:0.3s;
+}
+
+.s-menu ul li a:hover{
+    color:#B22222;
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background:#111;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+/* Menü alanı */
+.s-kapsayici{
+    width:100%;
+    background:black;
+    padding:20px 50px;
+}
+
+/* İçerik hizalama */
+.s-icerik{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+/* Logo */
+.sahraclub p{
+    color:#B22222;
+    font-size:30px;
+    font-weight:bold;
+}
+
+.sahraclub p a{
+    color:#B22222;
+    text-decoration:none;
+    margin-left:10px;
+}
+
+/* Menü listesi */
+.s-icerik ul{
+    display:flex;
+    list-style:none;
+    gap:30px;
+}
+
+/* Menü elemanları */
+.s-icerik ul li{
+    display:flex;
+    align-items:center;
+    gap:8px;
+}
+
+/* İkon renkleri */
+.s-icerik ul li i{
+    color:#B22222;
+}
+
+/* Menü linkleri */
+.s-icerik ul li a{
+    color:white;
+    text-decoration:none;
+    font-size:18px;
+    transition:0.3s;
+}
+
+/* Hover efekti */
+.s-icerik ul li a:hover{
+    color:#B22222;
+}
+
+
+.menu a i{
+  margin-right:6px;
+}
+
+.logo i{
+  margin-right:8px;
+}
+
+/* Video alanı */
+.s-video{
+    width:80%;
+    margin:40px auto;
+}
+
+/* Youtube iframe */
+.s-video iframe{
+    width:100%;
+    height:500px;
+    border-radius:15px;
+}
+
+/* Başlık */
+.s-baslik{
+    text-align:center;
+    margin-top:30px;
+}
+
+.s-baslik h1{
+    color:white;
+    font-size:55px;
+    letter-spacing:3px;
+}
+
+.s-kapakalani{
+  height:100vh;
+
+  background:
+  linear-gradient(rgba(0,0,0,0.6),
+  rgba(0,0,0,0.6)),
+
+  url('https://images.unsplash.com/photo-1517836357463-d25dfeac3438?q=80&w=1400&auto=format&fit=crop');
+
+  background-size:cover;
+  background-position:center;
+
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  text-align:center;
+
+  padding:20px;
+
+  position:relative;
+}
+
+.s-kucukvideo{
+  position:absolute;
+
+  bottom:30px;
+  right:30px;
+
+  width:250px;
+  height:140px;
+
+  border-radius:15px;
+  overflow:hidden;
+
+  box-shadow:0 0 20px rgba(255,0,0,0.4);
+
+  opacity:0.9;
+  transition:0.3s;
+}
+
+.s-kucukvideo:hover{
+  transform:scale(1.05);
+  opacity:1;
+}
+
+.s-kucukvideo iframe{
+  width:100%;
+  height:100%;
+}

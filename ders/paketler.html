@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Paketler</title>
+
+  <style>
+
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:Arial, Helvetica, sans-serif;
+    }
+
+    body{
+      background:#111;
+      color:white;
+      /* Hocam burada spor temasına uygun olsun diye koyu arka plan kullandım */
+    }
+
+    .s-analan{
+      width:90%;
+      margin:auto;
+      padding:60px 0;
+      text-align:center;
+    }
+
+    .s-baslik{
+      font-size:45px;
+      margin-bottom:15px;
+      color:red;
+    }
+
+    .s-altbaslik{
+      color:#bbb;
+      margin-bottom:50px;
+      font-size:18px;
+    }
+
+    .s-kartlar{
+      display:flex;
+      justify-content:center;
+      gap:30px;
+      flex-wrap:wrap;
+      /*burada kartlar yan yana dizilsin diye flex kullandım */
+}
+
+    .s-kart{
+      background:#1c1c1c;
+      width:300px;
+      padding:35px;
+      border-radius:20px;
+      transition:0.3s;
+      box-shadow:0 0 15px rgba(255,0,0,0.1);
+      /* Hocam burası üyelik kutularının daha güzrl görünmesi için */
+}
+
+    .s-kart{
+      background:#1c1c1c;
+      width:300px;
+      padding:35px;
+      border-radius:20px;
+      transition:0.3s;
+      box-shadow:0 0 15px rgba(255,0,0,0.1);
+    }
+
+    .s-kart:hover{
+      transform:translateY(-10px);
+      box-shadow:0 0 25px rgba(255,0,0,0.4);
+      /*kullanıcı fareyi üstüne getirince hareket efekti verdim */
+    }
+
+    .s-kart h2{
+      color:red;
+      margin-bottom:20px;
+      font-size:30px;
+    }
+
+    .s-fiyat{
+      font-size:40px;
+      margin-bottom:25px;
+      font-weight:bold;
+    }
+
+    .s-ozellikler{
+      list-style:none;
+      margin-bottom:30px;
+    }
+
+    .s-ozellikler li{
+      margin:12px 0;
+      color:#ddd;
+    }
+
+    .s-buton{
+      display:inline-block;
+      padding:12px 25px;
+      background:red;
+      color:white;
+      text-decoration:none;
+      border-radius:10px;
+      transition:0.3s;
+      font-weight:bold;
+      /*satın alma butonunu daha belirgin yaptım */
+    }
+
+    .s-buton:hover{
+      background:#cc0000;
+      transform:scale(1.05);
+    }
+
+  </style>
+</head>
+<body>
+
+  <div class="s-analan">
+
+    <h1 class="s-baslik">ÜYELİK PAKETLERİ</h1>
+
+    <p class="s-altbaslik">
+      Sana en uygun paketi seç ve dönüşümüne başla.
+    </p>
+
+    <div class="s-kartlar">
+
+  
+
+      <div class="s-kart">
+
+        <h2>Başlangıç</h2>
+
+        <div class="s-fiyat">499₺</div>
+
+        <ul class="s-ozellikler">
+          <li>✔ Haftalık Giriş</li>
+          <li>✔ Kardiyo Alanı</li>
+          <li>✔ Soyunma Odası</li>
+        </ul>
+
+        <a href="kayit.php" class="s-buton">
+          Satın Al
+        </a>
+
+      </div>
+
+      <div class="s-kart">
+
+        <h2>Premium</h2>
+
+        <div class="s-fiyat">899₺</div>
+
+        <ul class="s-ozellikler">
+          <li>✔ Sınırsız Giriş</li>
+          <li>✔ Grup Dersleri</li>
+          <li>✔ Protein Bar İndirimi</li>
+        </ul>
+
+        <a href="kayit.php" class="s-buton">
+          Satın Al
+        </a>
+
+      </div>
+
+    
+
+      <div class="s-kart">
+
+        <h2>VIP</h2>
+
+        <div class="s-fiyat">1499₺</div>
+
+        <ul class="s-ozellikler">
+          <li>✔ Özel Koçluk</li>
+          <li>✔ VIP Alan</li>
+          <li>✔ Beslenme Programı</li>
+        </ul>
+
+        <a href="kayit.php" class="s-buton">
+          Satın Al
+        </a>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</body>
+</html>

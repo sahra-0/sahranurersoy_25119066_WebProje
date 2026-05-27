@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fitness Club</title>
+
+  <link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <style>
+
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:Arial, Helvetica, sans-serif;
+    }
+
+    body{
+      background:#111;
+      color:white;
+    }
+
+
+    nav{
+      width:100%;
+      padding:20px 8%;
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      position:absolute;
+      top:0;
+      left:0;
+      z-index:10;
+      /* Hocam burada menüyü üst kısma sabit gibi yerleştirdim */
+    }
+
+    .s-logo{
+      font-size:28px;
+      font-weight:bold;
+      color:red;
+    }
+
+    .s-menu{
+      display:flex;
+      gap:25px;
+      /*menülerin yan yana görünmesi için flex kullandım */
+    }
+
+    .s-menu a{
+      color:white;
+      text-decoration:none;
+      transition:0.3s;
+    }
+
+    .s-menu a:hover{
+      color:red;
+      /*burda kullanıcı fareyi üstüne getirince renk değişim efekti verdim */
+    }
+
+
+    .s-kapakalani{
+      height:100vh;
+
+      background:
+      linear-gradient(rgba(0,0,0,0.6),
+      rgba(0,0,0,0.6)),
+
+      url('https://images.unsplash.com/photo-1517836357463-d25dfeac3438?q=80&w=1400&auto=format&fit=crop');
+
+      background-size:cover;
+      background-position:center;
+
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      text-align:center;
+
+      padding:20px;
+      /*Hocam burada ana kapak alanına arka plan resmi ekledim */
+
+    }
+
+    .s-kapakicerik{
+      max-width:700px;
+    }
+
+    .s-kapakalani h1{
+      font-size:65px;
+      margin-bottom:20px;
+      line-height:1.2;
+    }
+
+    .s-kapakalani h1 span{
+      color:red;
+    }
+
+    .s-kapakalani p{
+      color:#ddd;
+      font-size:18px;
+      margin-bottom:35px;
+      line-height:1.6;
+    }
+
+    .s-buton{
+      display:inline-block;
+      padding:14px 32px;
+      background:red;
+      color:white;
+      text-decoration:none;
+      border-radius:10px;
+      transition:0.3s;
+      font-weight:bold;
+    }
+
+    .s-buton:hover{
+      background:#cc0000;
+      transform:scale(1.05);
+    }
+
+    .s-kucukvideo{
+  position:absolute;
+  right:30px;
+  bottom:30px;
+
+  width:240px;
+  height:135px;
+
+  border-radius:15px;
+  overflow:hidden;
+
+  box-shadow:0 0 20px rgba(255,0,0,0.4);
+}
+
+.s-kucukvideo iframe{
+  width:100%;
+  height:100%;
+}
+
+   
+
+    @media(max-width:768px){
+
+      nav{
+        flex-direction:column;
+        gap:15px;
+      }
+
+      .s-kapakalani h1{
+        font-size:42px;
+      }
+
+      .s-kapakalani p{
+        font-size:16px;
+      }
+      /*Hocam burada mobil cihazlar için responsive ayar yaptım */
+    }
+
+  </style>
+</head>
+<body>
+
+
+<nav>
+<!-- Hocam burada üst menü alanını oluşturdum -->
+
+  <div class="s-logo">
+    <i class="fa-solid fa-dumbbell"></i> GYM
+  </div>
+
+  <div class="s-menu">
+
+    <a href="ders.html">
+      <i class="fa-solid fa-house"></i>
+      Ana Sayfa
+    </a>
+
+    <a href="kayit.php">
+      <i class="fa-solid fa-user-plus"></i>
+      Kayıt Ol
+    </a>
+
+    <a href="iletisim.php">
+      <i class="fa-solid fa-phone"></i>
+      İletişim
+    </a>
+
+  </div>
+
+</nav>
+
+    <section class="s-kapakalani">
+
+  <div class="s-kapakicerik">
+
+    <h1>
+      Gücünü <span>Keşfet</span>
+    </h1>
+
+    <p>
+      Modern ekipmanlar, profesyonel ortam ve
+      yüksek motivasyon ile hedeflerine ulaş.
+    </p>
+
+    <a href="paketler.html" class="s-buton">
+      Paketleri İncele
+    </a>
+
+  </div>
+
+  <!-- Hocam burada da sayfanın köşesine küçük video ekledim -->
+  <div class="s-kucukvideo">
+
+    <iframe
+      src="https://www.youtube.com/embed/XVNaQlh65Kk"
+      allowfullscreen>
+    </iframe>
+
+  </div>
+
+</section>
